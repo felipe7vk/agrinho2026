@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Sustentabilidade no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <h1>Agrinho <span>2026</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre o Projeto</a></li>
+                    <li><a href="#dicas">Dicas Sustentáveis</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="banner">
+        <div class="interface">
+            <div class="texto-banner">
+                <h2>Alimentando o Futuro com Inovação</h2>
+                <p>Como a tecnologia e a sustentabilidade transformam o campo e protegem o nosso amanhã.</p>
+                <a href="#sobre" class="btn">Saber Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="interface">
+            <h2>O Projeto Agrinho</h2>
+            <p>O Agrinho 2026 nos convida a refletir sobre o papel da tecnologia no campo. Longe de ser apenas sobre máquinas, a inovação no agro serve para economizar água, reduzir o uso de defensivos e garantir que a terra continue fértil para as próximas gerações.</p>
+        </div>
+    </section>
+
+    <section id="dicas" class="dicas">
+        <div class="interface">
+            <h2>Práticas Sustentáveis</h2>
+            <p class="subtitulo">Clique nos botões para descobrir como ajudar o planeta:</p>
+            
+            <div class="botoes-dicas">
+                <button onclick="mostrarDica('agua')">Uso da Água</button>
+                <button onclick="mostrarDica('solo')">Cuidado com o Solo</button>
+                <button onclick="mostrarDica('tech')">Tecnologia Verde</button>
+            </div>
+
+            <div id="caixa-dica" class="caixa-dica">
+                <p id="texto-dica">Selecione uma prática acima para ver os detalhes!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="interface">
+            <p>&copy; 2026 Projeto Agrinho - Desenvolvido para um futuro melhor.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

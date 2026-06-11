@@ -1,0 +1,189 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-escuro: #1b4d3e;
+    --verde-vivo: #2e8b57;
+    --laranja: #e67e22;
+    --cinza-claro: #f4f9f4;
+    --branco: #ffffff;
+}
+
+body {
+    background-color: var(--branco);
+    color: #333;
+}
+
+.interface {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4%;
+}
+
+/* Menu de Navegação */
+header {
+    background-color: var(--verde-escuro);
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header .interface {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: var(--branco);
+    font-size: 24px;
+}
+
+.logo h1 span {
+    color: var(--laranja);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--laranja);
+}
+
+/* Banner Principal */
+.banner {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: var(--branco);
+    text-align: center;
+    padding-top: 80px;
+}
+
+.texto-banner h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.texto-banner p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    background-color: var(--laranja);
+    color: var(--branco);
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #d35400;
+    transform: scale(1.05);
+}
+
+/* Seções Gerais */
+section {
+    padding: 80px 0;
+}
+
+.sobre {
+    background-color: var(--cinza-claro);
+    text-align: center;
+}
+
+.sobre h2, .dicas h2 {
+    color: var(--verde-escuro);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Seção Dicas (Interativa) */
+.dicas {
+    text-align: center;
+}
+
+.subtitulo {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.botoes-dicas button {
+    background-color: var(--verde-vivo);
+    color: var(--branco);
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botoes-dicas button:hover {
+    background-color: var(--verde-escuro);
+}
+
+.caixa-dica {
+    margin-top: 30px;
+    background-color: var(--cinza-claro);
+    padding: 30px;
+    border-left: 5px solid var(--laranja);
+    border-radius: 4px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#texto-dica {
+    font-size: 18px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+}
